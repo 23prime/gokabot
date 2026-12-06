@@ -9,7 +9,7 @@ require (
 	github.com/ikawaha/kagome-dict/ipa v1.2.7
 	github.com/ikawaha/kagome/v2 v2.11.1
 	github.com/lib/pq v1.12.3
-	github.com/line/line-bot-sdk-go/v8 v8.23.0
+	github.com/line/line-bot-sdk-go/v8 v8.24.0
 )
 
 require (
